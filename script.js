@@ -78,28 +78,3 @@
                 targetPara.style.display = "none"; 
             }
         }
-    
-        //Assignmment 2: Functions Core Engine
-
-        const swapImage = () => {
-            const img = document.getElementById("mainImage");
-            img.src = (img.src.includes("id/10/")) ? "https://picsum.photos/id/20/320/200" : "https://picsum.photos/id/10/320/200";
-        };
-
-        const zoomIn = () => { document.getElementById("mainImage").style.transform = "scale(1.15)"; };
-        const zoomOut = () => { document.getElementById("mainImage").style.transform = "scale(1.0)"; };
-
-        const preview = (srcPath) => {
-            const clearedPath = srcPath.replace("60/45", "320/200");
-            document.getElementById("galleryPreview").src = clearedPath;
-        };
-
-        const sliderImages = [
-            "https://picsum.photos/id/237/320/200",
-            "https://picsum.photos/id/450/320/200",
-            "https://picsum.photos/id/500/320/200"
-        ];
-        let currentSliderIndex = 0;
-        const updateSliderImage = () => { document.getElementById("sliderImage").src = sliderImages[currentSliderIndex]; };
-        const nextSlide = () => { currentSliderIndex = (currentSliderIndex + 1) % sliderImages.length; updateSliderImage(); };
-        const prevSlide = () => { currentSliderIndex = (currentSliderIndex - 1 + sliderImages.length) % sliderImages.length; updateSliderImage(); };
